@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.autoscroller.app-release-58:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.autoscroller.app-main-59:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.autoscroller.app-release-58:/xml_accessibility_service_config.xml.flat",
+        "source": "com.autoscroller.app-main-59:/xml/accessibility_service_config.xml"
+    },
+    {
+        "merged": "com.autoscroller.app-release-58:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.autoscroller.app-main-59:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.autoscroller.app-release-58:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.autoscroller.app-main-59:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.autoscroller.app-release-58:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.autoscroller.app-main-59:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.autoscroller.app-release-58:/drawable_ic_notification.xml.flat",
+        "source": "com.autoscroller.app-main-59:/drawable/ic_notification.xml"
+    }
+]

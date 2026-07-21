@@ -1,0 +1,1 @@
+-keep,allowobfuscation,allowshrinking class com.autoscroller.app.ui.screens.developer.DeveloperViewModel

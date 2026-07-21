@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="dark_background">#FF0D1117</color>
+    <color name="dark_surface">#FF161B22</color>
+    <color name="electric_blue">#FF00D4FF</color>
+    <string name="accessibility_service_description">AutoScroller uses accessibility services to perform automatic swipe gestures in supported short-form video applications such as YouTube Shorts, Instagram Reels, and others.</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="app_name">AutoScroller</string>
+    <string name="home_delay_label">Scroll Delay</string>
+    <string name="home_elapsed_label">Elapsed</string>
+    <string name="home_gestures_label">Gestures</string>
+    <string name="home_speed_label">Swipe Speed</string>
+    <string name="notification_channel_description">Shows when auto scroll is active</string>
+    <string name="notification_channel_name">Auto Scroll Service</string>
+    <string name="notification_text_initializing">Initializing…</string>
+    <string name="notification_text_paused">Auto scrolling paused</string>
+    <string name="notification_text_running">Auto scrolling in progress</string>
+    <string name="notification_title">AutoScroller Active</string>
+    <string name="permission_accessibility_action">Enable</string>
+    <string name="permission_accessibility_description">Required to perform automatic swipe gestures</string>
+    <string name="permission_accessibility_title">Accessibility Service</string>
+    <style name="Theme.AutoScroller" parent="android:Theme.Material.NoActionBar">
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@color/dark_background</item>
+        <item name="android:windowBackground">@color/dark_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+</resources>

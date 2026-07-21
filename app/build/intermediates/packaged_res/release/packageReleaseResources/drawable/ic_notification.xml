@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <!-- Double-chevron-down for notification icon (monochrome) -->
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M7.41,7.84L12,12.42L16.59,7.84L18,9.25L12,15.25L6,9.25Z" />
+    <path
+        android:fillColor="@android:color/white"
+        android:pathData="M7.41,12.84L12,17.42L16.59,12.84L18,14.25L12,20.25L6,14.25Z" />
+</vector>

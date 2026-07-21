@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AutoScroller</string>
+
+    <!-- Accessibility Service -->
+    <string name="accessibility_service_description">AutoScroller uses accessibility services to perform automatic swipe gestures in supported short-form video applications such as YouTube Shorts, Instagram Reels, and others.</string>
+
+    <!-- Notification -->
+    <string name="notification_channel_name">Auto Scroll Service</string>
+    <string name="notification_channel_description">Shows when auto scroll is active</string>
+    <string name="notification_title">AutoScroller Active</string>
+    <string name="notification_text_running">Auto scrolling in progress</string>
+    <string name="notification_text_paused">Auto scrolling paused</string>
+    <string name="notification_text_initializing">Initializing…</string>
+
+    <!-- Actions -->
+    <string name="action_start">Start</string>
+    <string name="action_stop">Stop</string>
+    <string name="action_pause">Pause</string>
+    <string name="action_resume">Resume</string>
+
+    <!-- Permissions -->
+    <string name="permission_accessibility_title">Accessibility Service</string>
+    <string name="permission_accessibility_description">Required to perform automatic swipe gestures</string>
+    <string name="permission_accessibility_action">Enable</string>
+
+    <!-- Home Screen -->
+    <string name="home_delay_label">Scroll Delay</string>
+    <string name="home_speed_label">Swipe Speed</string>
+    <string name="home_gestures_label">Gestures</string>
+    <string name="home_elapsed_label">Elapsed</string>
+</resources>
